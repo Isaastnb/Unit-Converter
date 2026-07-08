@@ -22,24 +22,24 @@ int main() {
     printf("3. Meters to Centimeters\n");
     printf("4. Centimeters to Meters\n");
     printf("Select your opition (1-4): ");
-    int opcion;
-    scanf("%d", &opcion);
-    if (opcion == 1) {
+    int option;
+    scanf("%d", &option);
+    if (option == 1) {
         float celsius;
         printf("Enter temperature in Celsius: ");
         scanf("%f", &celsius);
         printf("%.2f Celsius = %.2f Fahrenheit\n", celsius, conversorCF(celsius));
-    } else if (opcion == 2) {
+    } else if (option == 2) {
         float fahrenheit;
         printf("Enter temperature in Fahrenheit: ");
         scanf("%f", &fahrenheit);
         printf("%.2f Fahrenheit = %.2f Celsius\n", fahrenheit, conversorFC(fahrenheit));
-    } else if (opcion == 3) {
+    } else if (option == 3) {
         float metros;
         printf("Enter length in Meters: ");
         scanf("%f", &metros);
         printf("%.2f Meters = %.2f Centimeters\n", metros, conversorM_CM(metros));
-    } else if (opcion == 4) {
+    } else if (option == 4) {
         float centimetros;
         printf("Enter length in Centimeters: ");
         scanf("%f", &centimetros);
